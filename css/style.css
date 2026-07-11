@@ -1,0 +1,206 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffe4f2,#e7f4ff);
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(90deg,#ff4fa3,#ff7ac6);
+    color:white;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    margin-bottom:15px;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* SECTION */
+section{
+    width:90%;
+    max-width:1100px;
+    margin:35px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+section h2{
+    text-align:center;
+    color:#ff1493;
+    margin-bottom:20px;
+}
+
+/* FOTO PROFIL */
+
+#profile figure{
+    text-align:center;
+}
+
+#profile img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid hotpink;
+    box-shadow:0 8px 20px rgba(255,20,147,.4);
+    transition:.4s;
+}
+
+#profile img:hover{
+    transform:scale(1.08);
+}
+
+/* PARAGRAF */
+
+#profile p{
+    text-align:justify;
+    margin-top:15px;
+}
+
+/* GALLERY */
+
+#gallery ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    list-style:none;
+}
+
+#gallery figure{
+    background:#fff0f7;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+#gallery figure:hover{
+    transform:translateY(-8px);
+}
+
+#gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+#gallery figcaption{
+    padding:15px;
+    text-align:center;
+    color:#ff1493;
+    font-weight:bold;
+}
+
+/* VIDEO */
+
+#video ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    list-style:none;
+}
+
+#video video{
+    width:100%;
+    border-radius:15px;
+}
+
+/* BUKU TAMU */
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    font-weight:bold;
+}
+
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border:2px solid pink;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#ff1493;
+    color:white;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d10074;
+}
+
+/* FOOTER */
+
+footer{
+    background:#ff4fa3;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+}
+
+footer a:hover{
+    color:yellow;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav ul{
+flex-direction:column;
+gap:12px;
+}
+
+#profile img{
+width:150px;
+height:150px;
+}
+
+}
